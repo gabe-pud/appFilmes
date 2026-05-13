@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">appFilmes</string>
+    <string name="login_title">Login</string>
+    <string name="login_with_email">Login com E-mail</string>
+    <string name="login_with_google">Login com Google</string>
+    <string name="movie_title_placeholder">Título do Filme</string>
+    <string name="movie_status_placeholder">Status</string>
+    <string name="mark_as_watched">Marcar como assistido</string>
+    <string name="toolbar_title">Meus Filmes</string>
+    <string name="add_movie_description">Adicionar Filme</string>
+    <string name="delete_movie_description">Excluir Filme</string>
+    <string name="play_movie_description">Reproduzir Filme</string>
+</resources>
